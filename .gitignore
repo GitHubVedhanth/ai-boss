@@ -1,0 +1,109 @@
+# =========================
+
+# 🔹 GENERAL
+
+# =========================
+
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# =========================
+
+# 🔹 ENV FILES (IMPORTANT)
+
+# =========================
+
+.env
+backend/.env
+
+# =========================
+
+# 🔹 PYTHON (BACKEND)
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+backend/**pycache**/
+backend/venv/
+venv/
+env/
+.venv/
+
+# Python cache & test
+
+.pytest_cache/
+.cache/
+.coverage
+htmlcov/
+
+# Local DB
+
+backend/db.json
+
+# =========================
+
+# 🔹 NODE / REACT (FRONTEND)
+
+# =========================
+
+node_modules/
+frontendprev/node_modules/
+
+# Build outputs
+
+dist/
+build/
+
+# Vite cache
+
+.vite/
+
+# =========================
+
+# 🔹 BUN
+
+# =========================
+
+bun.lockb
+
+# =========================
+
+# 🔹 TYPESCRIPT
+
+# =========================
+
+*.tsbuildinfo
+
+# =========================
+
+# 🔹 IDE / EDITORS
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# 🔹 PLAYWRIGHT
+
+# =========================
+
+playwright-report/
+test-results/
+
+# =========================
+
+# 🔹 MISC
+
+# =========================
+
+*.sqlite3
+*.db
